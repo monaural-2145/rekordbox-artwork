@@ -1,1 +1,1 @@
-{"version": "1.2.0", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.0/rekordbox-artwork.zip", "notes": "どこにでもドロップ可能に / WAV→320kbps MP3変換 / リリース公開の自動化"}
+{"version": "1.2.1", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.1/rekordbox-artwork.zip", "notes": "exe版で指紋照合が使えないバグを修正（fpcalcの場所と設定ファイルの保存場所）"}
