@@ -1,1 +1,1 @@
-{"version": "1.2.1", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.1/rekordbox-artwork.zip", "notes": "exe版で指紋照合が使えないバグを修正（fpcalcの場所と設定ファイルの保存場所）"}
+{"notes": "正方形の画像だけ採用するように変更（長方形は次の候補へ）。Spotify検索の診断ログを追加（認証情報なし／見つからずをログに出す）", "version": "1.2.3", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.3/rekordbox-artwork.zip"}
