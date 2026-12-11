@@ -1,1 +1,1 @@
-{"notes": "正方形の画像だけ採用するように変更（長方形は次の候補へ）。Spotify検索の診断ログを追加（認証情報なし／見つからずをログに出す）", "version": "1.2.3", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.3/rekordbox-artwork.zip"}
+{"notes": "SoundCloud検索の精度を改善（投稿者名も採点に入れ、候補を10件に増やし、アートワークが無い投稿を除外）。見つからない場合にログを出す", "version": "1.2.4", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.4/rekordbox-artwork.zip"}
