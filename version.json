@@ -1,1 +1,1 @@
-{"notes": "SoundCloud検索の精度を改善（投稿者名も採点に入れ、候補を10件に増やし、アートワークが無い投稿を除外）。見つからない場合にログを出す", "version": "1.2.4", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.4/rekordbox-artwork.zip"}
+{"notes": "SoundCloud検索を曲名一致優先に変更（曲名が強く一致すればアーティスト名が違っても採用。ミックス名などの表記ゆれも吸収）", "version": "1.2.5", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.5/rekordbox-artwork.zip"}
