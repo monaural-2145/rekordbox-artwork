@@ -1,1 +1,1 @@
-{"notes": "SoundCloud検索を曲名一致優先に変更（曲名が強く一致すればアーティスト名が違っても採用。ミックス名などの表記ゆれも吸収）", "version": "1.2.5", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.5/rekordbox-artwork.zip"}
+{"notes": "タグの曲名で見つからなかったとき、ファイル名でも探し直すように変更（検索順は指紋＞タグ＞ファイル名）", "version": "1.2.6", "zip_url": "https://github.com/monaural-2145/rekordbox-artwork/releases/download/v1.2.6/rekordbox-artwork.zip"}
